@@ -9,7 +9,7 @@ app = Flask(__name__)
 CORS(
     app,
     supports_credentials=True,
-    origins=["https://TU-PAGINA.netlify.app"]
+    origins=["https://stalwart-pastelito-94b583.netlify.app/"]
 )
 
 # 🔑 Clave secreta para sesiones (puedes cambiarla)
@@ -73,3 +73,4 @@ def panel():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
